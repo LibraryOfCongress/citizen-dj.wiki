@@ -4,9 +4,9 @@
 
 The prototype will be iteratively developed via this website:
 
-- [Homepage](https://citizendj.brianfoo.com/)
-- [About this project](https://citizendj.brianfoo.com/about/)
-- [Submitting feedback](https://citizendj.brianfoo.com/feedback/)
+- [Homepage](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/)
+- [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
+- [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
 
 ## Documents
 
