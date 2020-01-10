@@ -6,7 +6,8 @@
 
 Listing most recent content first.
 
-1. [Spreadsheet of candidate LOC A/V collections](https://docs.google.com/spreadsheets/d/1j3mcfaPxSZjOXca_4KUoh1uCwQbzuenchyyfmJCPvas/edit?usp=sharing) - provides columns for current access statuses _(2020-12-22, ongoing)_
-1. [Draft of Guide to Copyright & Ethics of Digital Sampling](https://docs.google.com/document/d/1gVzjRjigZ2zjPM-aHbqhRIqPc79zg5-t0XCGFEJ1BeQ/edit?usp=sharing) _(2020-12-22)_
-1. [Project overview / quick-pitch](https://docs.google.com/document/d/1A31K4nS7gqbOVG6jwY7NshyBa7sMDRqFjbb52F6ZwLs/edit?usp=sharing) _(2020-12-22)_
+1. [Bibliography for the ethics of digital sampling](https://docs.google.com/spreadsheets/d/1QXPizU7PanmHeeJZXE-B_QElWLJX75VHq_cPHokc9A4/edit?usp=sharing) _(2019-12-22)_
+1. [Spreadsheet of candidate LOC A/V collections](https://docs.google.com/spreadsheets/d/1j3mcfaPxSZjOXca_4KUoh1uCwQbzuenchyyfmJCPvas/edit?usp=sharing) - provides columns for current access statuses _(2019-12-22, ongoing)_
+1. [Draft of Guide to Copyright & Ethics of Digital Sampling](https://docs.google.com/document/d/1gVzjRjigZ2zjPM-aHbqhRIqPc79zg5-t0XCGFEJ1BeQ/edit?usp=sharing) _(2019-12-22)_
+1. [Project overview / quick-pitch](https://docs.google.com/document/d/1A31K4nS7gqbOVG6jwY7NshyBa7sMDRqFjbb52F6ZwLs/edit?usp=sharing) _(2019-12-22)_
 
