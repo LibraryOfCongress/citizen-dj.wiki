@@ -3,10 +3,10 @@
 ## Prototypes
 
 The prototype will be iteratively developed via this website:
-[https://citizendj.brianfoo.com/](https://citizendj.brianfoo.com/)
 
-Instructions for feedback can be found here:
-[https://citizendj.brianfoo.com/feedback/](https://citizendj.brianfoo.com/feedback/)
+- [Homepage](https://citizendj.brianfoo.com/)
+- [About this project](https://citizendj.brianfoo.com/about/)
+- [Submitting feedback](https://citizendj.brianfoo.com/feedback/)
 
 ## Documents
 
