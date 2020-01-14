@@ -12,6 +12,7 @@ The prototype will be iteratively developed via this website:
 
 Listing most recent content first.
 
+1. [List of musicians and influencers](https://docs.google.com/document/d/1de0Nbbb0nW6C_iGqhbnjcreIJzJMy1nj-P63rfxMO0g/edit?usp=sharing) _(2020-01-14)_
 1. [Bibliography for the ethics of digital sampling](https://docs.google.com/spreadsheets/d/1QXPizU7PanmHeeJZXE-B_QElWLJX75VHq_cPHokc9A4/edit?usp=sharing) _(2019-12-22)_
 1. [Spreadsheet of candidate LOC A/V collections](https://docs.google.com/spreadsheets/d/1j3mcfaPxSZjOXca_4KUoh1uCwQbzuenchyyfmJCPvas/edit?usp=sharing) - provides columns for current access statuses _(2019-12-22, ongoing)_
 1. [Draft of Guide to Copyright & Ethics of Digital Sampling](https://docs.google.com/document/d/1gVzjRjigZ2zjPM-aHbqhRIqPc79zg5-t0XCGFEJ1BeQ/edit?usp=sharing) _(2019-12-22)_
