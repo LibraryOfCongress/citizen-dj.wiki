@@ -8,6 +8,10 @@ The prototype will be iteratively developed via this website:
 - [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
 - [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
 
+## Collections
+
+- [Current list of collection statuses and tasks](https://docs.google.com/spreadsheets/d/1HiEKeYsKPbDRRVqwqw3mEoc6GSoQDKg9EiKmm-4ypqg/edit?usp=sharing) _(2020-01-16 - ongoing)_
+
 ## Documents
 
 Listing most recent content first.
