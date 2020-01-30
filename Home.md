@@ -17,15 +17,15 @@ The prototype will be iteratively developed via this website:
 Using the [LOC API](https://libraryofcongress.github.io/data-exploration/), I made some very simple reports on statistics of what's available for use via loc.gov
 
 - [All sound recordings that are downloadable offsite](https://www.loc.gov/audio/?fa=access-restricted:false%7Conline-format:audio&q=%22No+known+restrictions%22+OR+%22No+known+copyright+restriction%22+OR+%22Library+is+not+aware+of+any+copyrights%22&st=gallery)
-   - And also must contain one of the following text strings: "No known restrictions", "No known copyright restriction", "Library is not aware of any copyrights"
+   - And also must contain one of the following text strings: **"No known restrictions"**, **"No known copyright restriction"**, **"Library is not aware of any copyrights"**
    - [Statistics](https://github.com/LibraryOfCongress/citizen-dj/wiki/Report-for-no-known-copyright-audio-on-loc.gov)
-   - Summary: ~56 days of content, almost exclusively AFC field recordings
+   - Summary: **~56 days** of content, almost exclusively AFC field recordings
 - [All MBRS material that is downloadable offsite](https://www.loc.gov/audio/?fa=partof:motion+picture,+broadcasting+and+recorded+sound+division&fo=json)
    - [Statistics](https://github.com/LibraryOfCongress/citizen-dj/wiki/Report-for-downloadable-MBRS-A-V-content-on-loc.gov)
-   - Summary: ~9 days of content, a mix of interviews and films
+   - Summary: **~9 days** of content, a mix of interviews and films
 - [All National Jukebox material (including streaming-only material)](https://www.loc.gov/audio/?fa=partof:national+jukebox)
    - [Statistics](https://github.com/LibraryOfCongress/citizen-dj/wiki/Report-for-National-Jukebox-audio-on-loc.gov)
-   - Summary: ~22 days of content, mostly pre 1925 music, about half in English
+   - Summary: **~22 days** of content, mostly pre 1925 music, about half in English
 
 ## Documents
 
