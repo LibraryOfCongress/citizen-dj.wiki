@@ -4,6 +4,7 @@
 
 The prototype will be iteratively developed via this website:
 
+- [A video demo of the prototype](https://vimeo.com/390791056/7574a6f090) _(2020-02-11)_
 - [Homepage](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/)
 - [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
 - [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
