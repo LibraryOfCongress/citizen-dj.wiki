@@ -9,6 +9,11 @@ The prototype will be iteratively developed via this website:
 - [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
 - [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
 
+## Assets
+
+- [Citizen DJ Logo](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citzen_dj_logo.jpg)
+- [Citizen DJ Banner](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citzen_dj_banner_highres.jpg)
+
 ## Collections
 
 - [Current list of collection statuses and tasks](https://docs.google.com/spreadsheets/d/1HiEKeYsKPbDRRVqwqw3mEoc6GSoQDKg9EiKmm-4ypqg/edit?usp=sharing) _(2020-01-16 - ongoing)_
