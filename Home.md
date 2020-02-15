@@ -8,6 +8,7 @@ The prototype will be iteratively developed via this website:
 - [Homepage](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/)
 - [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
 - [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
+- [Early visualization demonstrating how clips are extracted/analyzed from audio from LOC documentary video](https://www.dropbox.com/s/siyl46q2ih71zj8/gov.archives.arc.47097_features_web.mp4?dl=0) (video)
 
 ## Assets
 
