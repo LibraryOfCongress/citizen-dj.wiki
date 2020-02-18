@@ -12,8 +12,8 @@ The prototype will be iteratively developed via this website:
 
 ## Assets
 
-- [Citizen DJ Logo](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citzen_dj_logo.jpg)
-- [Citizen DJ Banner](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citzen_dj_banner_highres.jpg)
+- [Citizen DJ Logo](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citizen_dj_logo.jpg)
+- [Citizen DJ Banner](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citizen_dj_banner_highres.jpg)
 
 ## Collections
 
