@@ -4,10 +4,11 @@
 
 The prototype will be iteratively developed via this website:
 
+- [Link to prototype](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/)
 - [A video demo of the prototype](https://vimeo.com/390791056/7574a6f090) _(2020-02-11)_
-- [Homepage](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/)
 - [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
 - [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
+- [TODO's for app](https://github.com/LibraryOfCongress/citizen-dj/issues)
 - [Early visualization demonstrating how clips are extracted/analyzed from audio from LOC documentary video](https://www.dropbox.com/s/siyl46q2ih71zj8/gov.archives.arc.47097_features_web.mp4?dl=0) (video)
 
 ## Assets
