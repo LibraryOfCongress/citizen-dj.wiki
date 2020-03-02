@@ -19,6 +19,7 @@ The prototype will be iteratively developed via this website:
 ## Collections
 
 - [Current list of collection statuses and tasks](https://docs.google.com/spreadsheets/d/1HiEKeYsKPbDRRVqwqw3mEoc6GSoQDKg9EiKmm-4ypqg/edit?usp=sharing) _(2020-01-16 - ongoing)_
+- [Item metadata for select collections](https://docs.google.com/spreadsheets/d/1wrTEyPLxDAzJkIkxDkEh8w8-D3YTyIewIgCWDwcxIsA/edit#gid=249327638)
 
 ### Statistics
 
