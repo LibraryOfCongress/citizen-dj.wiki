@@ -40,6 +40,7 @@ Using the [LOC API](https://libraryofcongress.github.io/data-exploration/), I ma
 
 Listing most recent content first.
 
+1. [Collection rights statements](https://docs.google.com/document/d/1_a7Sg0E8eFaW59zwdC8qzmE-swGIm72GnlSUranQMew/edit?usp=sharing) _(2020-03-13)_
 1. [Generic project description](https://docs.google.com/document/d/1ko-uAHOEaenUgvRMNuxxZX2EMadtLWZ_2m7oqTC6RgI/edit?usp=sharing) _(2020-02-07)_
 1. [Project description for recorded poetry](https://docs.google.com/document/d/1fw_shG5lsT_kjQCuvNQDIYe_ncSOcZdHO__mpkutVwk/edit?usp=sharing) _(2020-02-07)_
 1. [Project description for National Jukebox](https://docs.google.com/document/d/15X99NfzvZCkcmQGrc-nwadrqgCyjxgkCGhilwjr6_IE/edit?usp=sharing) _(2020-01-23)_
