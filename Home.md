@@ -5,11 +5,17 @@
 The prototype will be iteratively developed via this website:
 
 - [Link to prototype](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/)
-- [A video demo of the prototype](https://vimeo.com/390791056/7574a6f090) _(2020-02-11)_
 - [About this project](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/about/)
 - [Submitting feedback](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/feedback/)
 - [TODO's for app](https://github.com/LibraryOfCongress/citizen-dj/issues)
 - [Early visualization demonstrating how clips are extracted/analyzed from audio from LOC documentary video](https://www.dropbox.com/s/siyl46q2ih71zj8/gov.archives.arc.47097_features_web.mp4?dl=0) (video)
+
+## Video demos
+
+- [A 30-second video preview showing explore and remix](https://vimeo.com/404080130/b780a6cc8a) _(2020-04-04)_
+    - [The full recording of the explore tool](https://www.dropbox.com/s/8x7a70983k811kv/citizen_dj_explore_2020-04-04_full.mp4?dl=0)
+    - [The full recording of the remix tool](https://www.dropbox.com/s/99s3uwicmida2cq/citizen_dj_remix_2020-04-04_full.mp4?dl=0)
+- [A video demo of the prototype for internal use](https://vimeo.com/390791056/7574a6f090) _(2020-02-11)_
 
 ## Assets
 
