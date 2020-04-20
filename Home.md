@@ -24,6 +24,7 @@ The prototype will be iteratively developed via this website:
 
 - [Citizen DJ Logo](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citizen_dj_logo.jpg)
 - [Citizen DJ Banner](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/img/citizen_dj_banner_highres.jpg)
+- [Citizen DJ Logo EPS](https://www.dropbox.com/s/n27k8svsyo85y3o/citizen_dj_logo.eps?dl=1)
 
 ## Collections
 
