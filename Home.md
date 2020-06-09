@@ -6,6 +6,7 @@ The prototype will be iteratively developed via this website:
 
 - [Link to prototype](https://citizen-dj.labs.loc.gov/)
     - [User testing April 2020](http://citizendj.labs.loc.gov.s3-website-us-east-1.amazonaws.com/usertesting-2020-04/) _(now inactive)_
+- [Tasks/statuses for June and July development](https://github.com/LibraryOfCongress/citizen-dj/projects/1)
 - [About this project](https://citizen-dj.labs.loc.gov/about/)
 - [Submitting feedback](https://citizen-dj.labs.loc.gov/feedback/)
 - [TODO's for app](https://github.com/LibraryOfCongress/citizen-dj/issues)
