@@ -14,6 +14,9 @@ The prototype will be iteratively developed via this website:
 
 ## Video demos
 
+- [A 10 minute demo for September launch](https://vimeo.com/450541755/a22f12dd9f) _(2020-08-22)_
+   - [Download video via Dropbox](https://www.dropbox.com/s/b077t72siu7cphe/citizen_dj_02_demo_2020-08-22_vimeo.mp4?dl=1)
+   - [Download video with no commentary](https://www.dropbox.com/s/po4bkuh4gw7qfzr/demo_2020-08-22_no_commentary.mp4?dl=1)
 - [An 8 minute demo for the April user testing event](https://vimeo.com/409898255/5a780f29f1) _(2020-04-20)_ - Also [available for download](https://www.dropbox.com/s/w6l5zigt7x59val/citizen_dj_02_demo_2020-04-20.mp4?dl=1)
     - [With an introduction to the project](https://www.dropbox.com/s/o17c9dvotyznj53/citizen_dj_01_intro_2020-04-20.mp4?dl=0)
     - [And a call to action](https://www.dropbox.com/s/ofv26669dtbt3nk/citizen_dj_03_call_to_action_2020-04-20.mp4?dl=0)
